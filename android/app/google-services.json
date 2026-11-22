@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978217843100",
+    "project_id": "exploraapp-35439",
+    "storage_bucket": "exploraapp-35439.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978217843100:android:853a71fbcd1c44be9cb059",
+        "android_client_info": {
+          "package_name": "com.example.explora_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApIy2AE46SALCxzEKz0M2xtQct4sWQC8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
